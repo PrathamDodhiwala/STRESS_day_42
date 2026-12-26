@@ -1,0 +1,298 @@
+test_id,test,inputs,formula,expected,reference_actual,tolerance,application_actual,application_status
+1,Quarter balance,Base Q1,assets-liabilities-equity,0,5.684341886080802e-14,1e-07,,Pending
+2,Quarter balance,Base Q2,assets-liabilities-equity,0,3.410605131648481e-13,1e-07,,Pending
+3,Quarter balance,Base Q3,assets-liabilities-equity,0,4.547473508864641e-13,1e-07,,Pending
+4,Quarter balance,Base Q4,assets-liabilities-equity,0,1.1368683772161603e-13,1e-07,,Pending
+5,Quarter balance,Base Q5,assets-liabilities-equity,0,2.2737367544323206e-13,1e-07,,Pending
+6,Quarter balance,Base Q6,assets-liabilities-equity,0,3.410605131648481e-13,1e-07,,Pending
+7,Quarter balance,Base Q7,assets-liabilities-equity,0,4.547473508864641e-13,1e-07,,Pending
+8,Quarter balance,Base Q8,assets-liabilities-equity,0,2.8421709430404007e-13,1e-07,,Pending
+9,Quarter balance,Base Q9,assets-liabilities-equity,0,5.684341886080802e-14,1e-07,,Pending
+10,Quarter balance,Base Q10,assets-liabilities-equity,0,1.7053025658242404e-13,1e-07,,Pending
+11,Quarter balance,Base Q11,assets-liabilities-equity,0,2.8421709430404007e-13,1e-07,,Pending
+12,Quarter balance,Base Q12,assets-liabilities-equity,0,3.979039320256561e-13,1e-07,,Pending
+13,Quarter balance,Optimistic growth Q1,assets-liabilities-equity,0,1.7053025658242404e-13,1e-07,,Pending
+14,Quarter balance,Optimistic growth Q2,assets-liabilities-equity,0,3.979039320256561e-13,1e-07,,Pending
+15,Quarter balance,Optimistic growth Q3,assets-liabilities-equity,0,3.410605131648481e-13,1e-07,,Pending
+16,Quarter balance,Optimistic growth Q4,assets-liabilities-equity,0,-1.1368683772161603e-13,1e-07,,Pending
+17,Quarter balance,Optimistic growth Q5,assets-liabilities-equity,0,-1.1368683772161603e-13,1e-07,,Pending
+18,Quarter balance,Optimistic growth Q6,assets-liabilities-equity,0,2.8421709430404007e-13,1e-07,,Pending
+19,Quarter balance,Optimistic growth Q7,assets-liabilities-equity,0,5.684341886080802e-14,1e-07,,Pending
+20,Quarter balance,Optimistic growth Q8,assets-liabilities-equity,0,2.2737367544323206e-13,1e-07,,Pending
+21,Quarter balance,Optimistic growth Q9,assets-liabilities-equity,0,2.2737367544323206e-13,1e-07,,Pending
+22,Quarter balance,Optimistic growth Q10,assets-liabilities-equity,0,1.1368683772161603e-13,1e-07,,Pending
+23,Quarter balance,Optimistic growth Q11,assets-liabilities-equity,0,-5.684341886080802e-14,1e-07,,Pending
+24,Quarter balance,Optimistic growth Q12,assets-liabilities-equity,0,0.0,1e-07,,Pending
+25,Quarter balance,Mild recession Q1,assets-liabilities-equity,0,5.684341886080802e-14,1e-07,,Pending
+26,Quarter balance,Mild recession Q2,assets-liabilities-equity,0,1.1368683772161603e-13,1e-07,,Pending
+27,Quarter balance,Mild recession Q3,assets-liabilities-equity,0,4.547473508864641e-13,1e-07,,Pending
+28,Quarter balance,Mild recession Q4,assets-liabilities-equity,0,1.7053025658242404e-13,1e-07,,Pending
+29,Quarter balance,Mild recession Q5,assets-liabilities-equity,0,1.1368683772161603e-13,1e-07,,Pending
+30,Quarter balance,Mild recession Q6,assets-liabilities-equity,0,1.7053025658242404e-13,1e-07,,Pending
+31,Quarter balance,Mild recession Q7,assets-liabilities-equity,0,3.979039320256561e-13,1e-07,,Pending
+32,Quarter balance,Mild recession Q8,assets-liabilities-equity,0,1.7053025658242404e-13,1e-07,,Pending
+33,Quarter balance,Mild recession Q9,assets-liabilities-equity,0,3.410605131648481e-13,1e-07,,Pending
+34,Quarter balance,Mild recession Q10,assets-liabilities-equity,0,0.0,1e-07,,Pending
+35,Quarter balance,Mild recession Q11,assets-liabilities-equity,0,5.684341886080802e-14,1e-07,,Pending
+36,Quarter balance,Mild recession Q12,assets-liabilities-equity,0,5.684341886080802e-14,1e-07,,Pending
+37,Quarter balance,Severe recession Q1,assets-liabilities-equity,0,-1.4210854715202004e-13,1e-07,,Pending
+38,Quarter balance,Severe recession Q2,assets-liabilities-equity,0,2.2737367544323206e-13,1e-07,,Pending
+39,Quarter balance,Severe recession Q3,assets-liabilities-equity,0,1.1368683772161603e-13,1e-07,,Pending
+40,Quarter balance,Severe recession Q4,assets-liabilities-equity,0,-5.684341886080802e-14,1e-07,,Pending
+41,Quarter balance,Severe recession Q5,assets-liabilities-equity,0,-1.1368683772161603e-13,1e-07,,Pending
+42,Quarter balance,Severe recession Q6,assets-liabilities-equity,0,2.8421709430404007e-13,1e-07,,Pending
+43,Quarter balance,Severe recession Q7,assets-liabilities-equity,0,-3.410605131648481e-13,1e-07,,Pending
+44,Quarter balance,Severe recession Q8,assets-liabilities-equity,0,-5.684341886080802e-14,1e-07,,Pending
+45,Quarter balance,Severe recession Q9,assets-liabilities-equity,0,1.7053025658242404e-13,1e-07,,Pending
+46,Quarter balance,Severe recession Q10,assets-liabilities-equity,0,1.7053025658242404e-13,1e-07,,Pending
+47,Quarter balance,Severe recession Q11,assets-liabilities-equity,0,-1.7053025658242404e-13,1e-07,,Pending
+48,Quarter balance,Severe recession Q12,assets-liabilities-equity,0,2.8421709430404007e-13,1e-07,,Pending
+49,Quarter balance,Inflation shock Q1,assets-liabilities-equity,0,-2.842170943040401e-14,1e-07,,Pending
+50,Quarter balance,Inflation shock Q2,assets-liabilities-equity,0,2.842170943040401e-14,1e-07,,Pending
+51,Quarter balance,Inflation shock Q3,assets-liabilities-equity,0,2.842170943040401e-14,1e-07,,Pending
+52,Quarter balance,Inflation shock Q4,assets-liabilities-equity,0,3.410605131648481e-13,1e-07,,Pending
+53,Quarter balance,Inflation shock Q5,assets-liabilities-equity,0,5.684341886080802e-14,1e-07,,Pending
+54,Quarter balance,Inflation shock Q6,assets-liabilities-equity,0,-5.684341886080802e-14,1e-07,,Pending
+55,Quarter balance,Inflation shock Q7,assets-liabilities-equity,0,-1.1368683772161603e-13,1e-07,,Pending
+56,Quarter balance,Inflation shock Q8,assets-liabilities-equity,0,1.7053025658242404e-13,1e-07,,Pending
+57,Quarter balance,Inflation shock Q9,assets-liabilities-equity,0,-1.1368683772161603e-13,1e-07,,Pending
+58,Quarter balance,Inflation shock Q10,assets-liabilities-equity,0,2.2737367544323206e-13,1e-07,,Pending
+59,Quarter balance,Inflation shock Q11,assets-liabilities-equity,0,1.1368683772161603e-13,1e-07,,Pending
+60,Quarter balance,Inflation shock Q12,assets-liabilities-equity,0,2.8421709430404007e-13,1e-07,,Pending
+61,Quarter balance,Interest rate increase Q1,assets-liabilities-equity,0,1.9895196601282805e-13,1e-07,,Pending
+62,Quarter balance,Interest rate increase Q2,assets-liabilities-equity,0,2.5579538487363607e-13,1e-07,,Pending
+63,Quarter balance,Interest rate increase Q3,assets-liabilities-equity,0,1.7053025658242404e-13,1e-07,,Pending
+64,Quarter balance,Interest rate increase Q4,assets-liabilities-equity,0,1.7053025658242404e-13,1e-07,,Pending
+65,Quarter balance,Interest rate increase Q5,assets-liabilities-equity,0,-1.1368683772161603e-13,1e-07,,Pending
+66,Quarter balance,Interest rate increase Q6,assets-liabilities-equity,0,5.115907697472721e-13,1e-07,,Pending
+67,Quarter balance,Interest rate increase Q7,assets-liabilities-equity,0,0.0,1e-07,,Pending
+68,Quarter balance,Interest rate increase Q8,assets-liabilities-equity,0,2.2737367544323206e-13,1e-07,,Pending
+69,Quarter balance,Interest rate increase Q9,assets-liabilities-equity,0,1.7053025658242404e-13,1e-07,,Pending
+70,Quarter balance,Interest rate increase Q10,assets-liabilities-equity,0,-2.2737367544323206e-13,1e-07,,Pending
+71,Quarter balance,Interest rate increase Q11,assets-liabilities-equity,0,1.7053025658242404e-13,1e-07,,Pending
+72,Quarter balance,Interest rate increase Q12,assets-liabilities-equity,0,5.684341886080802e-14,1e-07,,Pending
+73,Quarter balance,Interest rate decline Q1,assets-liabilities-equity,0,3.979039320256561e-13,1e-07,,Pending
+74,Quarter balance,Interest rate decline Q2,assets-liabilities-equity,0,1.1368683772161603e-13,1e-07,,Pending
+75,Quarter balance,Interest rate decline Q3,assets-liabilities-equity,0,3.410605131648481e-13,1e-07,,Pending
+76,Quarter balance,Interest rate decline Q4,assets-liabilities-equity,0,2.2737367544323206e-13,1e-07,,Pending
+77,Quarter balance,Interest rate decline Q5,assets-liabilities-equity,0,2.8421709430404007e-13,1e-07,,Pending
+78,Quarter balance,Interest rate decline Q6,assets-liabilities-equity,0,5.684341886080802e-14,1e-07,,Pending
+79,Quarter balance,Interest rate decline Q7,assets-liabilities-equity,0,2.8421709430404007e-13,1e-07,,Pending
+80,Quarter balance,Interest rate decline Q8,assets-liabilities-equity,0,-5.684341886080802e-14,1e-07,,Pending
+81,Quarter balance,Interest rate decline Q9,assets-liabilities-equity,0,5.684341886080802e-14,1e-07,,Pending
+82,Quarter balance,Interest rate decline Q10,assets-liabilities-equity,0,-5.684341886080802e-14,1e-07,,Pending
+83,Quarter balance,Interest rate decline Q11,assets-liabilities-equity,0,0.0,1e-07,,Pending
+84,Quarter balance,Interest rate decline Q12,assets-liabilities-equity,0,1.1368683772161603e-13,1e-07,,Pending
+85,Quarter balance,Credit deterioration Q1,assets-liabilities-equity,0,-3.979039320256561e-13,1e-07,,Pending
+86,Quarter balance,Credit deterioration Q2,assets-liabilities-equity,0,1.9895196601282805e-13,1e-07,,Pending
+87,Quarter balance,Credit deterioration Q3,assets-liabilities-equity,0,-2.842170943040401e-14,1e-07,,Pending
+88,Quarter balance,Credit deterioration Q4,assets-liabilities-equity,0,-1.7053025658242404e-13,1e-07,,Pending
+89,Quarter balance,Credit deterioration Q5,assets-liabilities-equity,0,-5.115907697472721e-13,1e-07,,Pending
+90,Quarter balance,Credit deterioration Q6,assets-liabilities-equity,0,3.979039320256561e-13,1e-07,,Pending
+91,Quarter balance,Credit deterioration Q7,assets-liabilities-equity,0,1.7053025658242404e-13,1e-07,,Pending
+92,Quarter balance,Credit deterioration Q8,assets-liabilities-equity,0,1.1368683772161603e-13,1e-07,,Pending
+93,Quarter balance,Credit deterioration Q9,assets-liabilities-equity,0,1.7053025658242404e-13,1e-07,,Pending
+94,Quarter balance,Credit deterioration Q10,assets-liabilities-equity,0,1.7053025658242404e-13,1e-07,,Pending
+95,Quarter balance,Credit deterioration Q11,assets-liabilities-equity,0,2.8421709430404007e-13,1e-07,,Pending
+96,Quarter balance,Credit deterioration Q12,assets-liabilities-equity,0,2.8421709430404007e-13,1e-07,,Pending
+97,Quarter balance,Property market deterioration Q1,assets-liabilities-equity,0,-5.684341886080802e-14,1e-07,,Pending
+98,Quarter balance,Property market deterioration Q2,assets-liabilities-equity,0,8.526512829121202e-14,1e-07,,Pending
+99,Quarter balance,Property market deterioration Q3,assets-liabilities-equity,0,3.126388037344441e-13,1e-07,,Pending
+100,Quarter balance,Property market deterioration Q4,assets-liabilities-equity,0,1.7053025658242404e-13,1e-07,,Pending
+101,Quarter balance,Property market deterioration Q5,assets-liabilities-equity,0,-1.7053025658242404e-13,1e-07,,Pending
+102,Quarter balance,Property market deterioration Q6,assets-liabilities-equity,0,2.8421709430404007e-13,1e-07,,Pending
+103,Quarter balance,Property market deterioration Q7,assets-liabilities-equity,0,5.115907697472721e-13,1e-07,,Pending
+104,Quarter balance,Property market deterioration Q8,assets-liabilities-equity,0,4.547473508864641e-13,1e-07,,Pending
+105,Quarter balance,Property market deterioration Q9,assets-liabilities-equity,0,5.115907697472721e-13,1e-07,,Pending
+106,Quarter balance,Property market deterioration Q10,assets-liabilities-equity,0,5.115907697472721e-13,1e-07,,Pending
+107,Quarter balance,Property market deterioration Q11,assets-liabilities-equity,0,1.7053025658242404e-13,1e-07,,Pending
+108,Quarter balance,Property market deterioration Q12,assets-liabilities-equity,0,1.7053025658242404e-13,1e-07,,Pending
+109,Quarter balance,Deposit outflow stress Q1,assets-liabilities-equity,0,8.526512829121202e-14,1e-07,,Pending
+110,Quarter balance,Deposit outflow stress Q2,assets-liabilities-equity,0,-2.2737367544323206e-13,1e-07,,Pending
+111,Quarter balance,Deposit outflow stress Q3,assets-liabilities-equity,0,5.684341886080802e-14,1e-07,,Pending
+112,Quarter balance,Deposit outflow stress Q4,assets-liabilities-equity,0,5.684341886080802e-14,1e-07,,Pending
+113,Quarter balance,Deposit outflow stress Q5,assets-liabilities-equity,0,1.1368683772161603e-13,1e-07,,Pending
+114,Quarter balance,Deposit outflow stress Q6,assets-liabilities-equity,0,0.0,1e-07,,Pending
+115,Quarter balance,Deposit outflow stress Q7,assets-liabilities-equity,0,-3.410605131648481e-13,1e-07,,Pending
+116,Quarter balance,Deposit outflow stress Q8,assets-liabilities-equity,0,-3.979039320256561e-13,1e-07,,Pending
+117,Quarter balance,Deposit outflow stress Q9,assets-liabilities-equity,0,5.684341886080802e-14,1e-07,,Pending
+118,Quarter balance,Deposit outflow stress Q10,assets-liabilities-equity,0,-1.7053025658242404e-13,1e-07,,Pending
+119,Quarter balance,Deposit outflow stress Q11,assets-liabilities-equity,0,-3.979039320256561e-13,1e-07,,Pending
+120,Quarter balance,Deposit outflow stress Q12,assets-liabilities-equity,0,-1.7053025658242404e-13,1e-07,,Pending
+121,Quarter balance,Operational risk shock Q1,assets-liabilities-equity,0,1.7053025658242404e-13,1e-07,,Pending
+122,Quarter balance,Operational risk shock Q2,assets-liabilities-equity,0,5.684341886080802e-14,1e-07,,Pending
+123,Quarter balance,Operational risk shock Q3,assets-liabilities-equity,0,-1.7053025658242404e-13,1e-07,,Pending
+124,Quarter balance,Operational risk shock Q4,assets-liabilities-equity,0,2.2737367544323206e-13,1e-07,,Pending
+125,Quarter balance,Operational risk shock Q5,assets-liabilities-equity,0,3.979039320256561e-13,1e-07,,Pending
+126,Quarter balance,Operational risk shock Q6,assets-liabilities-equity,0,3.410605131648481e-13,1e-07,,Pending
+127,Quarter balance,Operational risk shock Q7,assets-liabilities-equity,0,0.0,1e-07,,Pending
+128,Quarter balance,Operational risk shock Q8,assets-liabilities-equity,0,5.684341886080802e-14,1e-07,,Pending
+129,Quarter balance,Operational risk shock Q9,assets-liabilities-equity,0,3.979039320256561e-13,1e-07,,Pending
+130,Quarter balance,Operational risk shock Q10,assets-liabilities-equity,0,-5.684341886080802e-14,1e-07,,Pending
+131,Quarter balance,Operational risk shock Q11,assets-liabilities-equity,0,6.252776074688882e-13,1e-07,,Pending
+132,Quarter balance,Operational risk shock Q12,assets-liabilities-equity,0,2.2737367544323206e-13,1e-07,,Pending
+133,Quarter balance,Combined severe stress Q1,assets-liabilities-equity,0,-5.684341886080802e-14,1e-07,,Pending
+134,Quarter balance,Combined severe stress Q2,assets-liabilities-equity,0,1.1368683772161603e-13,1e-07,,Pending
+135,Quarter balance,Combined severe stress Q3,assets-liabilities-equity,0,-1.4210854715202004e-14,1e-07,,Pending
+136,Quarter balance,Combined severe stress Q4,assets-liabilities-equity,0,-2.842170943040401e-14,1e-07,,Pending
+137,Quarter balance,Combined severe stress Q5,assets-liabilities-equity,0,-3.410605131648481e-13,1e-07,,Pending
+138,Quarter balance,Combined severe stress Q6,assets-liabilities-equity,0,3.126388037344441e-13,1e-07,,Pending
+139,Quarter balance,Combined severe stress Q7,assets-liabilities-equity,0,8.526512829121202e-14,1e-07,,Pending
+140,Quarter balance,Combined severe stress Q8,assets-liabilities-equity,0,5.400124791776761e-13,1e-07,,Pending
+141,Quarter balance,Combined severe stress Q9,assets-liabilities-equity,0,1.1368683772161603e-13,1e-07,,Pending
+142,Quarter balance,Combined severe stress Q10,assets-liabilities-equity,0,1.9895196601282805e-13,1e-07,,Pending
+143,Quarter balance,Combined severe stress Q11,assets-liabilities-equity,0,-1.7053025658242404e-13,1e-07,,Pending
+144,Quarter balance,Combined severe stress Q12,assets-liabilities-equity,0,0.0,1e-07,,Pending
+145,Historical balance,FY2024,assets-liabilities-equity,0,8.526512829121202e-14,1e-07,,Pending
+146,Historical balance,FY2025,assets-liabilities-equity,0,2.2737367544323206e-13,1e-07,,Pending
+147,Historical balance,FY2026,assets-liabilities-equity,0,1.7053025658242404e-13,1e-07,,Pending
+148,Retained earnings,2024,opening+profit-dividends,50.929937032533005,50.92993703253301,1e-07,,Pending
+149,Retained earnings,2025,opening+profit-dividends,58.112364049941505,58.11236404994151,1e-07,,Pending
+150,Retained earnings,2026,opening+profit-dividends,65.29479106735,65.29479106735002,1e-07,,Pending
+151,Quarter capital ratio,Base Q1,(CET1+Tier2)/RWA,0.14846282448094306,0.14846282448094306,1e-08,,Pending
+152,Quarter capital ratio,Base Q2,(CET1+Tier2)/RWA,0.1522688243672205,0.1522688243672205,1e-08,,Pending
+153,Quarter capital ratio,Base Q3,(CET1+Tier2)/RWA,0.1560139723941625,0.1560139723941625,1e-08,,Pending
+154,Quarter capital ratio,Base Q4,(CET1+Tier2)/RWA,0.159699202826763,0.159699202826763,1e-08,,Pending
+155,Quarter capital ratio,Base Q5,(CET1+Tier2)/RWA,0.16332543657816403,0.16332543657816403,1e-08,,Pending
+156,Quarter capital ratio,Base Q6,(CET1+Tier2)/RWA,0.16689358137243634,0.16689358137243634,1e-08,,Pending
+157,Quarter capital ratio,Base Q7,(CET1+Tier2)/RWA,0.17040453190622867,0.17040453190622867,1e-08,,Pending
+158,Quarter capital ratio,Base Q8,(CET1+Tier2)/RWA,0.17385917000926457,0.17385917000926457,1e-08,,Pending
+159,Quarter capital ratio,Base Q9,(CET1+Tier2)/RWA,0.17725836480366639,0.17725836480366639,1e-08,,Pending
+160,Quarter capital ratio,Base Q10,(CET1+Tier2)/RWA,0.18060297286208615,0.18060297286208615,1e-08,,Pending
+161,Quarter capital ratio,Base Q11,(CET1+Tier2)/RWA,0.1838938383646277,0.1838938383646277,1e-08,,Pending
+162,Quarter capital ratio,Base Q12,(CET1+Tier2)/RWA,0.18713179325454066,0.18713179325454066,1e-08,,Pending
+163,Quarter capital ratio,Optimistic growth Q1,(CET1+Tier2)/RWA,0.15257468891428203,0.15257468891428203,1e-08,,Pending
+164,Quarter capital ratio,Optimistic growth Q2,(CET1+Tier2)/RWA,0.15539103280879968,0.15539103280879968,1e-08,,Pending
+165,Quarter capital ratio,Optimistic growth Q3,(CET1+Tier2)/RWA,0.15815013796434857,0.15815013796434857,1e-08,,Pending
+166,Quarter capital ratio,Optimistic growth Q4,(CET1+Tier2)/RWA,0.160853391647616,0.160853391647616,1e-08,,Pending
+167,Quarter capital ratio,Optimistic growth Q5,(CET1+Tier2)/RWA,0.16350214924445197,0.16350214924445197,1e-08,,Pending
+168,Quarter capital ratio,Optimistic growth Q6,(CET1+Tier2)/RWA,0.16609773489867313,0.16609773489867313,1e-08,,Pending
+169,Quarter capital ratio,Optimistic growth Q7,(CET1+Tier2)/RWA,0.16864144214218493,0.16864144214218493,1e-08,,Pending
+170,Quarter capital ratio,Optimistic growth Q8,(CET1+Tier2)/RWA,0.17113453451633498,0.17113453451633498,1e-08,,Pending
+171,Quarter capital ratio,Optimistic growth Q9,(CET1+Tier2)/RWA,0.17357824618442377,0.17357824618442377,1e-08,,Pending
+172,Quarter capital ratio,Optimistic growth Q10,(CET1+Tier2)/RWA,0.17597378253531257,0.17597378253531257,1e-08,,Pending
+173,Quarter capital ratio,Optimistic growth Q11,(CET1+Tier2)/RWA,0.1783223207780799,0.1783223207780799,1e-08,,Pending
+174,Quarter capital ratio,Optimistic growth Q12,(CET1+Tier2)/RWA,0.18062501052769142,0.18062501052769142,1e-08,,Pending
+175,Quarter capital ratio,Mild recession Q1,(CET1+Tier2)/RWA,0.14235953601130782,0.14235953601130782,1e-08,,Pending
+176,Quarter capital ratio,Mild recession Q2,(CET1+Tier2)/RWA,0.14793689884568584,0.14793689884568584,1e-08,,Pending
+177,Quarter capital ratio,Mild recession Q3,(CET1+Tier2)/RWA,0.15348553171299545,0.15348553171299545,1e-08,,Pending
+178,Quarter capital ratio,Mild recession Q4,(CET1+Tier2)/RWA,0.15900546994943887,0.15900546994943887,1e-08,,Pending
+179,Quarter capital ratio,Mild recession Q5,(CET1+Tier2)/RWA,0.16449674872547632,0.16449674872547632,1e-08,,Pending
+180,Quarter capital ratio,Mild recession Q6,(CET1+Tier2)/RWA,0.16995940304594412,0.16995940304594412,1e-08,,Pending
+181,Quarter capital ratio,Mild recession Q7,(CET1+Tier2)/RWA,0.1753934677501728,0.1753934677501728,1e-08,,Pending
+182,Quarter capital ratio,Mild recession Q8,(CET1+Tier2)/RWA,0.18079897751210355,0.18079897751210355,1e-08,,Pending
+183,Quarter capital ratio,Mild recession Q9,(CET1+Tier2)/RWA,0.18617596684040552,0.18617596684040552,1e-08,,Pending
+184,Quarter capital ratio,Mild recession Q10,(CET1+Tier2)/RWA,0.19152447007859186,0.19152447007859186,1e-08,,Pending
+185,Quarter capital ratio,Mild recession Q11,(CET1+Tier2)/RWA,0.19684452140513556,0.19684452140513556,1e-08,,Pending
+186,Quarter capital ratio,Mild recession Q12,(CET1+Tier2)/RWA,0.20213615483358477,0.20213615483358477,1e-08,,Pending
+187,Quarter capital ratio,Severe recession Q1,(CET1+Tier2)/RWA,0.10984570178353505,0.10984570178353505,1e-08,,Pending
+188,Quarter capital ratio,Severe recession Q2,(CET1+Tier2)/RWA,0.11660314282542297,0.11660314282542297,1e-08,,Pending
+189,Quarter capital ratio,Severe recession Q3,(CET1+Tier2)/RWA,0.12341996935298409,0.12341996935298409,1e-08,,Pending
+190,Quarter capital ratio,Severe recession Q4,(CET1+Tier2)/RWA,0.13029676327780415,0.13029676327780415,1e-08,,Pending
+191,Quarter capital ratio,Severe recession Q5,(CET1+Tier2)/RWA,0.13723411202723976,0.13723411202723976,1e-08,,Pending
+192,Quarter capital ratio,Severe recession Q6,(CET1+Tier2)/RWA,0.14423260858901238,0.14423260858901238,1e-08,,Pending
+193,Quarter capital ratio,Severe recession Q7,(CET1+Tier2)/RWA,0.151292851555991,0.151292851555991,1e-08,,Pending
+194,Quarter capital ratio,Severe recession Q8,(CET1+Tier2)/RWA,0.15841544517116157,0.15841544517116157,1e-08,,Pending
+195,Quarter capital ratio,Severe recession Q9,(CET1+Tier2)/RWA,0.1656009993727781,0.1656009993727781,1e-08,,Pending
+196,Quarter capital ratio,Severe recession Q10,(CET1+Tier2)/RWA,0.17285012983969333,0.17285012983969333,1e-08,,Pending
+197,Quarter capital ratio,Severe recession Q11,(CET1+Tier2)/RWA,0.18016345803686432,0.18016345803686432,1e-08,,Pending
+198,Quarter capital ratio,Severe recession Q12,(CET1+Tier2)/RWA,0.18754161126102942,0.18754161126102942,1e-08,,Pending
+199,Quarter capital ratio,Inflation shock Q1,(CET1+Tier2)/RWA,0.12358840122863204,0.12358840122863204,1e-08,,Pending
+200,Quarter capital ratio,Inflation shock Q2,(CET1+Tier2)/RWA,0.12831131895106587,0.12831131895106587,1e-08,,Pending
+201,Quarter capital ratio,Inflation shock Q3,(CET1+Tier2)/RWA,0.13302975317013238,0.13302975317013238,1e-08,,Pending
+202,Quarter capital ratio,Inflation shock Q4,(CET1+Tier2)/RWA,0.13774367935014079,0.13774367935014079,1e-08,,Pending
+203,Quarter capital ratio,Inflation shock Q5,(CET1+Tier2)/RWA,0.14245307318580083,0.14245307318580083,1e-08,,Pending
+204,Quarter capital ratio,Inflation shock Q6,(CET1+Tier2)/RWA,0.14715791060093228,0.14715791060093228,1e-08,,Pending
+205,Quarter capital ratio,Inflation shock Q7,(CET1+Tier2)/RWA,0.15185816774717853,0.15185816774717853,1e-08,,Pending
+206,Quarter capital ratio,Inflation shock Q8,(CET1+Tier2)/RWA,0.1565538210027268,0.1565538210027268,1e-08,,Pending
+207,Quarter capital ratio,Inflation shock Q9,(CET1+Tier2)/RWA,0.16124484697103228,0.16124484697103228,1e-08,,Pending
+208,Quarter capital ratio,Inflation shock Q10,(CET1+Tier2)/RWA,0.16593122247954833,0.16593122247954833,1e-08,,Pending
+209,Quarter capital ratio,Inflation shock Q11,(CET1+Tier2)/RWA,0.170612924578461,0.170612924578461,1e-08,,Pending
+210,Quarter capital ratio,Inflation shock Q12,(CET1+Tier2)/RWA,0.17528993053942954,0.17528993053942954,1e-08,,Pending
+211,Quarter capital ratio,Interest rate increase Q1,(CET1+Tier2)/RWA,0.13124236201473732,0.13124236201473732,1e-08,,Pending
+212,Quarter capital ratio,Interest rate increase Q2,(CET1+Tier2)/RWA,0.13581664764496193,0.13581664764496193,1e-08,,Pending
+213,Quarter capital ratio,Interest rate increase Q3,(CET1+Tier2)/RWA,0.14035704048324973,0.14035704048324973,1e-08,,Pending
+214,Quarter capital ratio,Interest rate increase Q4,(CET1+Tier2)/RWA,0.14486378328709118,0.14486378328709118,1e-08,,Pending
+215,Quarter capital ratio,Interest rate increase Q5,(CET1+Tier2)/RWA,0.14933711719757595,0.14933711719757595,1e-08,,Pending
+216,Quarter capital ratio,Interest rate increase Q6,(CET1+Tier2)/RWA,0.15377728174833838,0.15377728174833838,1e-08,,Pending
+217,Quarter capital ratio,Interest rate increase Q7,(CET1+Tier2)/RWA,0.15818451487448182,0.15818451487448182,1e-08,,Pending
+218,Quarter capital ratio,Interest rate increase Q8,(CET1+Tier2)/RWA,0.1625590529214808,0.1625590529214808,1e-08,,Pending
+219,Quarter capital ratio,Interest rate increase Q9,(CET1+Tier2)/RWA,0.16690113065406115,0.16690113065406115,1e-08,,Pending
+220,Quarter capital ratio,Interest rate increase Q10,(CET1+Tier2)/RWA,0.17121098126505746,0.17121098126505746,1e-08,,Pending
+221,Quarter capital ratio,Interest rate increase Q11,(CET1+Tier2)/RWA,0.1754888363842472,0.1754888363842472,1e-08,,Pending
+222,Quarter capital ratio,Interest rate increase Q12,(CET1+Tier2)/RWA,0.17973492608716188,0.17973492608716188,1e-08,,Pending
+223,Quarter capital ratio,Interest rate decline Q1,(CET1+Tier2)/RWA,0.15740459150312985,0.15740459150312985,1e-08,,Pending
+224,Quarter capital ratio,Interest rate decline Q2,(CET1+Tier2)/RWA,0.16189913700189812,0.16189913700189812,1e-08,,Pending
+225,Quarter capital ratio,Interest rate decline Q3,(CET1+Tier2)/RWA,0.1663418159208615,0.1663418159208615,1e-08,,Pending
+226,Quarter capital ratio,Interest rate decline Q4,(CET1+Tier2)/RWA,0.17073330970123327,0.17073330970123327,1e-08,,Pending
+227,Quarter capital ratio,Interest rate decline Q5,(CET1+Tier2)/RWA,0.17507429123451784,0.17507429123451784,1e-08,,Pending
+228,Quarter capital ratio,Interest rate decline Q6,(CET1+Tier2)/RWA,0.1793654249546386,0.1793654249546386,1e-08,,Pending
+229,Quarter capital ratio,Interest rate decline Q7,(CET1+Tier2)/RWA,0.18360736692946328,0.18360736692946328,1e-08,,Pending
+230,Quarter capital ratio,Interest rate decline Q8,(CET1+Tier2)/RWA,0.18780076495171918,0.18780076495171918,1e-08,,Pending
+231,Quarter capital ratio,Interest rate decline Q9,(CET1+Tier2)/RWA,0.19194625862929243,0.19194625862929243,1e-08,,Pending
+232,Quarter capital ratio,Interest rate decline Q10,(CET1+Tier2)/RWA,0.19604447947490336,0.19604447947490336,1e-08,,Pending
+233,Quarter capital ratio,Interest rate decline Q11,(CET1+Tier2)/RWA,0.20009605099515348,0.20009605099515348,1e-08,,Pending
+234,Quarter capital ratio,Interest rate decline Q12,(CET1+Tier2)/RWA,0.2041015887789369,0.2041015887789369,1e-08,,Pending
+235,Quarter capital ratio,Credit deterioration Q1,(CET1+Tier2)/RWA,0.11412675101827308,0.11412675101827308,1e-08,,Pending
+236,Quarter capital ratio,Credit deterioration Q2,(CET1+Tier2)/RWA,0.11958219007319092,0.11958219007319092,1e-08,,Pending
+237,Quarter capital ratio,Credit deterioration Q3,(CET1+Tier2)/RWA,0.125009305038013,0.125009305038013,1e-08,,Pending
+238,Quarter capital ratio,Credit deterioration Q4,(CET1+Tier2)/RWA,0.1304079542922888,0.1304079542922888,1e-08,,Pending
+239,Quarter capital ratio,Credit deterioration Q5,(CET1+Tier2)/RWA,0.13577799550746564,0.13577799550746564,1e-08,,Pending
+240,Quarter capital ratio,Credit deterioration Q6,(CET1+Tier2)/RWA,0.14111928564334797,0.14111928564334797,1e-08,,Pending
+241,Quarter capital ratio,Credit deterioration Q7,(CET1+Tier2)/RWA,0.14643168094453934,0.14643168094453934,1e-08,,Pending
+242,Quarter capital ratio,Credit deterioration Q8,(CET1+Tier2)/RWA,0.15171503693686633,0.15171503693686633,1e-08,,Pending
+243,Quarter capital ratio,Credit deterioration Q9,(CET1+Tier2)/RWA,0.15696920842378456,0.15696920842378456,1e-08,,Pending
+244,Quarter capital ratio,Credit deterioration Q10,(CET1+Tier2)/RWA,0.16219404948276703,0.16219404948276703,1e-08,,Pending
+245,Quarter capital ratio,Credit deterioration Q11,(CET1+Tier2)/RWA,0.16738941346167405,0.16738941346167405,1e-08,,Pending
+246,Quarter capital ratio,Credit deterioration Q12,(CET1+Tier2)/RWA,0.17255515297510524,0.17255515297510524,1e-08,,Pending
+247,Quarter capital ratio,Property market deterioration Q1,(CET1+Tier2)/RWA,0.12061945837749925,0.12061945837749925,1e-08,,Pending
+248,Quarter capital ratio,Property market deterioration Q2,(CET1+Tier2)/RWA,0.12625938984340318,0.12625938984340318,1e-08,,Pending
+249,Quarter capital ratio,Property market deterioration Q3,(CET1+Tier2)/RWA,0.13187003935319577,0.13187003935319577,1e-08,,Pending
+250,Quarter capital ratio,Property market deterioration Q4,(CET1+Tier2)/RWA,0.13745126049709644,0.13745126049709644,1e-08,,Pending
+251,Quarter capital ratio,Property market deterioration Q5,(CET1+Tier2)/RWA,0.14300290613327576,0.14300290613327576,1e-08,,Pending
+252,Quarter capital ratio,Property market deterioration Q6,(CET1+Tier2)/RWA,0.1485248283841951,0.1485248283841951,1e-08,,Pending
+253,Quarter capital ratio,Property market deterioration Q7,(CET1+Tier2)/RWA,0.15401687863292812,0.15401687863292812,1e-08,,Pending
+254,Quarter capital ratio,Property market deterioration Q8,(CET1+Tier2)/RWA,0.15947890751946397,0.15947890751946397,1e-08,,Pending
+255,Quarter capital ratio,Property market deterioration Q9,(CET1+Tier2)/RWA,0.16491076493699158,0.16491076493699158,1e-08,,Pending
+256,Quarter capital ratio,Property market deterioration Q10,(CET1+Tier2)/RWA,0.170312300028166,0.170312300028166,1e-08,,Pending
+257,Quarter capital ratio,Property market deterioration Q11,(CET1+Tier2)/RWA,0.1756833611813554,0.1756833611813554,1e-08,,Pending
+258,Quarter capital ratio,Property market deterioration Q12,(CET1+Tier2)/RWA,0.18102379602686988,0.18102379602686988,1e-08,,Pending
+259,Quarter capital ratio,Deposit outflow stress Q1,(CET1+Tier2)/RWA,0.1353379338260319,0.1353379338260319,1e-08,,Pending
+260,Quarter capital ratio,Deposit outflow stress Q2,(CET1+Tier2)/RWA,0.14135778526694595,0.14135778526694595,1e-08,,Pending
+261,Quarter capital ratio,Deposit outflow stress Q3,(CET1+Tier2)/RWA,0.1475745778780696,0.1475745778780696,1e-08,,Pending
+262,Quarter capital ratio,Deposit outflow stress Q4,(CET1+Tier2)/RWA,0.15398240342429662,0.15398240342429662,1e-08,,Pending
+263,Quarter capital ratio,Deposit outflow stress Q5,(CET1+Tier2)/RWA,0.1605755309175739,0.1605755309175739,1e-08,,Pending
+264,Quarter capital ratio,Deposit outflow stress Q6,(CET1+Tier2)/RWA,0.16734840129948989,0.16734840129948989,1e-08,,Pending
+265,Quarter capital ratio,Deposit outflow stress Q7,(CET1+Tier2)/RWA,0.17429562228338547,0.17429562228338547,1e-08,,Pending
+266,Quarter capital ratio,Deposit outflow stress Q8,(CET1+Tier2)/RWA,0.18141196335120122,0.18141196335120122,1e-08,,Pending
+267,Quarter capital ratio,Deposit outflow stress Q9,(CET1+Tier2)/RWA,0.18869235090041955,0.18869235090041955,1e-08,,Pending
+268,Quarter capital ratio,Deposit outflow stress Q10,(CET1+Tier2)/RWA,0.1961318635365984,0.1961318635365984,1e-08,,Pending
+269,Quarter capital ratio,Deposit outflow stress Q11,(CET1+Tier2)/RWA,0.20372572750712892,0.20372572750712892,1e-08,,Pending
+270,Quarter capital ratio,Deposit outflow stress Q12,(CET1+Tier2)/RWA,0.21146931227198057,0.21146931227198057,1e-08,,Pending
+271,Quarter capital ratio,Operational risk shock Q1,(CET1+Tier2)/RWA,0.1477199669319376,0.1477199669319376,1e-08,,Pending
+272,Quarter capital ratio,Operational risk shock Q2,(CET1+Tier2)/RWA,0.15124992756528294,0.15124992756528294,1e-08,,Pending
+273,Quarter capital ratio,Operational risk shock Q3,(CET1+Tier2)/RWA,0.15475118546402905,0.15475118546402905,1e-08,,Pending
+274,Quarter capital ratio,Operational risk shock Q4,(CET1+Tier2)/RWA,0.15822396425053045,0.15822396425053045,1e-08,,Pending
+275,Quarter capital ratio,Operational risk shock Q5,(CET1+Tier2)/RWA,0.16166848592899802,0.16166848592899802,1e-08,,Pending
+276,Quarter capital ratio,Operational risk shock Q6,(CET1+Tier2)/RWA,0.16508497089544918,0.16508497089544918,1e-08,,Pending
+277,Quarter capital ratio,Operational risk shock Q7,(CET1+Tier2)/RWA,0.16847363794762457,0.16847363794762457,1e-08,,Pending
+278,Quarter capital ratio,Operational risk shock Q8,(CET1+Tier2)/RWA,0.1718347042948694,0.1718347042948694,1e-08,,Pending
+279,Quarter capital ratio,Operational risk shock Q9,(CET1+Tier2)/RWA,0.17516838556798056,0.17516838556798056,1e-08,,Pending
+280,Quarter capital ratio,Operational risk shock Q10,(CET1+Tier2)/RWA,0.1784748958290181,0.1784748958290181,1e-08,,Pending
+281,Quarter capital ratio,Operational risk shock Q11,(CET1+Tier2)/RWA,0.18175444758108142,0.18175444758108142,1e-08,,Pending
+282,Quarter capital ratio,Operational risk shock Q12,(CET1+Tier2)/RWA,0.18500725177804972,0.18500725177804972,1e-08,,Pending
+283,Quarter capital ratio,Combined severe stress Q1,(CET1+Tier2)/RWA,0.051776039416116595,0.051776039416116595,1e-08,,Pending
+284,Quarter capital ratio,Combined severe stress Q2,(CET1+Tier2)/RWA,0.056777869548032094,0.056777869548032094,1e-08,,Pending
+285,Quarter capital ratio,Combined severe stress Q3,(CET1+Tier2)/RWA,0.06201276161457301,0.06201276161457301,1e-08,,Pending
+286,Quarter capital ratio,Combined severe stress Q4,(CET1+Tier2)/RWA,0.0674804447588087,0.0674804447588087,1e-08,,Pending
+287,Quarter capital ratio,Combined severe stress Q5,(CET1+Tier2)/RWA,0.07318072479527508,0.07318072479527508,1e-08,,Pending
+288,Quarter capital ratio,Combined severe stress Q6,(CET1+Tier2)/RWA,0.07911348334466958,0.07911348334466958,1e-08,,Pending
+289,Quarter capital ratio,Combined severe stress Q7,(CET1+Tier2)/RWA,0.08527867699651946,0.08527867699651946,1e-08,,Pending
+290,Quarter capital ratio,Combined severe stress Q8,(CET1+Tier2)/RWA,0.0916763364991647,0.0916763364991647,1e-08,,Pending
+291,Quarter capital ratio,Combined severe stress Q9,(CET1+Tier2)/RWA,0.09830656597640713,0.09830656597640713,1e-08,,Pending
+292,Quarter capital ratio,Combined severe stress Q10,(CET1+Tier2)/RWA,0.10516954217018883,0.10516954217018883,1e-08,,Pending
+293,Quarter capital ratio,Combined severe stress Q11,(CET1+Tier2)/RWA,0.11226551370867252,0.11226551370867252,1e-08,,Pending
+294,Quarter capital ratio,Combined severe stress Q12,(CET1+Tier2)/RWA,0.11959480039910673,0.11959480039910673,1e-08,,Pending
+295,Portfolio count,all,count,10000,10000,1e-08,,Pending
+296,Loan balance,segments,sum,2009.07049438,2009.07049438,1e-07,,Pending
+297,Correlation minimum eigenvalue,6x6 equicorrelation .25,1-rho,0.75,0.75,1e-08,,Pending

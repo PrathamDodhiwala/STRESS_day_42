@@ -1,0 +1,7 @@
+shock,threshold,search_max,status
+Credit loss,63.73709034930789,2009.07049438,Breach possible
+Market loss,63.73709034930789,482.1769186512,Breach possible
+Deposit outflow,443.7962828499318,1988.9797894361998,Breach possible
+RWA increase,554.2355682548509,1076.8210273025743,Breach possible
+Credit loss limited range,63.73709034930789,31.868545174653946,No breach in range
+Combined loss at half funding capacity,63.73709034930789,221.8981414249659,Breach possible

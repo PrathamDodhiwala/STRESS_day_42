@@ -1,0 +1,96 @@
+{
+  "loan_count": 10000,
+  "gross_loans": 2009.07049438,
+  "assets": 2651.9730525816,
+  "cash": 85.41430909892291,
+  "opening_cet1": 0.11940750447863455,
+  "opening_car": 0.14459502495459653,
+  "opening_allowance": 35.18754673942292,
+  "checks": 297,
+  "scenarios": [
+    {
+      "scenario": "Base",
+      "min_car": 0.14846282448094306,
+      "max_gap": 0,
+      "end_car": 0.18713179325454066,
+      "end_cash": 257.3426405880606
+    },
+    {
+      "scenario": "Optimistic growth",
+      "min_car": 0.15257468891428203,
+      "max_gap": 0,
+      "end_car": 0.18062501052769142,
+      "end_cash": 187.9872506368549
+    },
+    {
+      "scenario": "Mild recession",
+      "min_car": 0.14235953601130782,
+      "max_gap": 0,
+      "end_car": 0.20213615483358477,
+      "end_cash": 311.97765193818447
+    },
+    {
+      "scenario": "Severe recession",
+      "min_car": 0.10984570178353505,
+      "max_gap": 0,
+      "end_car": 0.18754161126102942,
+      "end_cash": 294.2090389858193
+    },
+    {
+      "scenario": "Inflation shock",
+      "min_car": 0.12358840122863204,
+      "max_gap": 0,
+      "end_car": 0.17528993053942954,
+      "end_cash": 183.32604288060713
+    },
+    {
+      "scenario": "Interest rate increase",
+      "min_car": 0.13124236201473732,
+      "max_gap": 0,
+      "end_car": 0.17973492608716188,
+      "end_cash": 248.3328407520453
+    },
+    {
+      "scenario": "Interest rate decline",
+      "min_car": 0.15740459150312985,
+      "max_gap": 0,
+      "end_car": 0.2041015887789369,
+      "end_cash": 187.75081499122774
+    },
+    {
+      "scenario": "Credit deterioration",
+      "min_car": 0.11412675101827308,
+      "max_gap": 0,
+      "end_car": 0.17255515297510524,
+      "end_cash": 369.4637818634012
+    },
+    {
+      "scenario": "Property market deterioration",
+      "min_car": 0.12061945837749925,
+      "max_gap": 0,
+      "end_car": 0.18102379602686988,
+      "end_cash": 369.4637818634012
+    },
+    {
+      "scenario": "Deposit outflow stress",
+      "min_car": 0.1353379338260319,
+      "max_gap": 475.3487779354948,
+      "end_car": 0.21146931227198057,
+      "end_cash": -333.1285768620992
+    },
+    {
+      "scenario": "Operational risk shock",
+      "min_car": 0.1477199669319376,
+      "max_gap": 0,
+      "end_car": 0.18500725177804972,
+      "end_cash": 212.24670948647184
+    },
+    {
+      "scenario": "Combined severe stress",
+      "min_car": 0.051776039416116595,
+      "max_gap": 500.8655885014631,
+      "end_car": 0.11959480039910673,
+      "end_cash": -195.2634707825551
+    }
+  ]
+}

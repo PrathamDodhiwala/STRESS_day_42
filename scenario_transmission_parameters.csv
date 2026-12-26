@@ -1,0 +1,13 @@
+scenario,loan_growth,deposit_growth,rate_shock,pd_multiplier,lgd_add,runoff,operational_multiplier,spread_shock
+Base,0.06,0.06,0,1,0,0.08,1,0
+Optimistic growth,0.09,0.08,-0.005,0.8,-0.03,0.06,0.8,-0.002
+Mild recession,0.01,0.02,-0.005,1.5,0.05,0.12,1.2,0.005
+Severe recession,-0.04,-0.03,-0.01,3,0.15,0.2,1.7,0.02
+Inflation shock,0.02,0.01,0.02,1.5,0.05,0.14,1.4,0.008
+Interest rate increase,0.03,0.03,0.02,1.2,0.03,0.12,1,0.004
+Interest rate decline,0.05,0.04,-0.02,1.1,0.02,0.08,1,-0.002
+Credit deterioration,0,0.02,0,2.5,0.12,0.1,1.2,0.01
+Property market deterioration,0,0.02,0,2,0.2,0.12,1.2,0.01
+Deposit outflow stress,0,-0.12,0.01,1.4,0.04,0.35,1.2,0.005
+Operational risk shock,0.03,0.03,0,1,0.02,0.1,5,0
+Combined severe stress,-0.06,-0.15,0.03,4,0.25,0.45,5,0.03

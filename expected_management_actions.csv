@@ -1,0 +1,13 @@
+scenario,capital_required,liquidity_required,injection,term_funding,annual_cost,feasible
+Base,0,0,0,0,0.0,True
+Optimistic growth,0,0,0,0,0.0,True
+Mild recession,0,0,0,0,0.0,True
+Severe recession,12.59228361482893,0,12.59228361482893,0,1.5110740337794715,True
+Inflation shock,0,0,0,0,0.0,True
+Interest rate increase,0,0,0,0,0.0,True
+Interest rate decline,0,0,0,0,0.0,True
+Credit deterioration,2.085147161109788,0,2.085147161109788,0,0.2502176593331745,True
+Property market deterioration,0,0,0,0,0.0,True
+Deposit outflow stress,0,475.3487779354948,274.4417284974948,200.907049438,49.005571374739375,True
+Operational risk shock,0,0,0,0,0.0,True
+Combined severe stress,163.04456001974359,500.8655885014631,299.9585390634631,200.907049438,52.067588642655565,True

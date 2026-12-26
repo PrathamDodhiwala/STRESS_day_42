@@ -1,0 +1,7 @@
+variable,pd_multiplier,lgd_add,market_yield_shock,deposit_runoff,operational_multiplier,rate_shock
+pd_multiplier,1,0.25,0.25,0.25,0.25,0.25
+lgd_add,0.25,1,0.25,0.25,0.25,0.25
+market_yield_shock,0.25,0.25,1,0.25,0.25,0.25
+deposit_runoff,0.25,0.25,0.25,1,0.25,0.25
+operational_multiplier,0.25,0.25,0.25,0.25,1,0.25
+rate_shock,0.25,0.25,0.25,0.25,0.25,1

@@ -1,0 +1,7 @@
+shock,lower,upper,tolerance
+Credit loss,0,2009.07049438,1e-06
+Market loss,0,482.1769186512,1e-06
+Deposit outflow,0,1988.9797894361998,1e-06
+RWA increase,0,1076.8210273025743,1e-06
+Credit loss limited range,0,31.868545174653946,1e-06
+Combined loss at half funding capacity,0,221.8981414249659,1e-06

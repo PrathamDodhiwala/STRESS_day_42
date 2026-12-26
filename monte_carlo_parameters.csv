@@ -1,0 +1,7 @@
+variable,distribution,mean,sd,lower,upper
+pd_multiplier,Clipped normal,1.5,0.5,0.1,5
+lgd_add,Clipped normal,0.05,0.08,-0.2,0.5
+market_yield_shock,Clipped normal,0.01,0.015,-0.05,0.08
+deposit_runoff,Clipped normal,0.15,0.08,0,0.6
+operational_multiplier,Clipped normal,1.5,0.5,0,6
+rate_shock,Clipped normal,0,0.015,-0.05,0.08

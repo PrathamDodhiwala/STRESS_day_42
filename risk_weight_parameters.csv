@@ -1,0 +1,6 @@
+category,risk_weight
+Retail,0.75
+SME,1
+Corporate,1
+Market proxy,0.5
+Operational proxy,0.08

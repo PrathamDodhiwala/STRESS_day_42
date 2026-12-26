@@ -1,0 +1,13 @@
+scenario,rate_shock,spread_shock
+Base,0,0
+Optimistic growth,-0.005,-0.002
+Mild recession,-0.005,0.005
+Severe recession,-0.01,0.02
+Inflation shock,0.02,0.008
+Interest rate increase,0.02,0.004
+Interest rate decline,-0.02,-0.002
+Credit deterioration,0,0.01
+Property market deterioration,0,0.01
+Deposit outflow stress,0.01,0.005
+Operational risk shock,0,0
+Combined severe stress,0.03,0.03

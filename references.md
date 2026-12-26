@@ -1,0 +1,13 @@
+# References (reviewed 10 December 2026)
+- RBI Commercial Banks Prudential Norms on Capital Adequacy Directions, 2025: https://rbi.org.in/ScriptS/NotificationPreVersion.aspx?Histid=124&id=13159
+- RBI Fifth Amendment, quarterly profit eligibility: https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13446&Mode=0
+- RBI capital minima summary: https://www.rbi.org.in/Scripts/PublicationsView.aspx?id=23136
+- RBI ALM Directions: https://rbi.org.in/scripts/BS_ViewMasDirections.aspx?id=13147
+- RBI Annual Report, revised LCR effective 1 April 2026: https://rbi.org.in/scriptS/AnnualReportPublications.aspx?Id=1466
+- RBI ECL directions effective 1 April 2027: https://rbi.org.in/scripts/NotificationUser.aspx?Id=13400&Mode=0
+- RBI transitional capital treatment: https://www.rbi.org.in/Scripts/bs_viewcontent.aspx?Id=4751
+- Basel stress testing principles: https://www.bis.org/committees/bcbs/basel-consolidated-guidelines/module/rma/30
+- Basel IRRBB: https://www.bis.org/committees/bcbs/basel-framework/standard/srp/31/inforce/2026-01-01/published/2024-07-16
+- Basel LCR: https://www.bis.org/committees/bcbs/basel-framework/standard/lcr?allChapters=true
+- Basel NSFR: https://www.bis.org/committees/bcbs/basel-framework/standard/nsf?allChapters=true
+- IMF joint solvency/liquidity stress testing: https://www.imf.org/en/publications/wp/issues/2020/06/05/liquidity-at-risk-joint-stress-testing-of-solvency-and-liquidity-49325

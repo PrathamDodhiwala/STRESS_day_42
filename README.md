@@ -1,4 +1,9 @@
 # STRESS — Day 42 Banking Resilience Command Centre
+
+[![Watch the demo](media/poster.jpg)](media/demo.mp4)
+
+▶ **[Watch the demo video](media/demo.mp4)**
+
 Synthetic educational bank; amounts INR crore, rates decimal. Not a regulatory compliance or real bank assessment.
 
 ## Windows PowerShell
